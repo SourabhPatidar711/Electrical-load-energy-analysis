@@ -1,0 +1,7 @@
+appliance,rated_power_watts,quantity,hours_per_day
+Fan,75,4,5
+LED Bulb,9,6,8
+Television,100,1,4
+Refrigerator,180,1,8
+Air Conditioner,1500,1,6
+Laptop,65,2,5

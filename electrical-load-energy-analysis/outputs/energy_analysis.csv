@@ -1,0 +1,7 @@
+appliance,rated_power_watts,quantity,hours_per_day,daily_energy_kwh,monthly_energy_kwh,estimated_monthly_cost
+Fan,75.0,4,5.0,1.5,45.0,315.0
+LED Bulb,9.0,6,8.0,0.432,12.96,90.72
+Television,100.0,1,4.0,0.4,12.0,84.0
+Refrigerator,180.0,1,8.0,1.44,43.2,302.4
+Air Conditioner,1500.0,1,6.0,9.0,270.0,1890.0
+Laptop,65.0,2,5.0,0.65,19.5,136.5
