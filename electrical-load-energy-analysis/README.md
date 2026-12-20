@@ -104,12 +104,3 @@ The program prints the estimated total daily consumption, monthly consumption, a
 - Compare estimated consumption across multiple months.
 - Add actual meter readings for estimate-versus-actual comparison.
 
-## Author
-
-**Sourabh Patidar**
-
-B.Tech – Electronics & Telecommunication
-
----
-
-*Created as a learning project to practice basic electrical energy calculations and structured data analysis.*
